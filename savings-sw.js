@@ -1,4 +1,4 @@
-const CACHE='savings-private-shell-v2',BASE=new URL('./',self.location.href);
+const CACHE='savings-private-shell-v6',BASE=new URL('./',self.location.href);
 const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./savings-180.png','./savings-192.png','./savings-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(f=>new URL(f,BASE)));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('savings-private-shell-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
