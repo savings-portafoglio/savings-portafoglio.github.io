@@ -1,0 +1,2 @@
+# Savings
+Work only in this repository. Do not modify ROBE FIT, 365 or their hosting. This app must retain a separate HTTPS origin, a dedicated manifest and icons, a Savings-only service worker and cache prefix, and the local encrypted vault named savings-vault-envelope-v1. Never embed actual user balances, movements, credentials, or backups into the repository. Never clear or overwrite other application data. Keep backup format backward compatible. All financial records stay client-side; no external APIs or analytics.

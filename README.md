@@ -1,0 +1,3 @@
+# Savings
+Static, client-side-only personal virtual-envelope ledger. No financial records or credentials are bundled. The demo is fictional and ephemeral. A unique HTTPS origin is required for password encryption and service worker caching. AES-GCM with PBKDF2 SHA-256 (600000 iterations); backup uses the same encrypted envelope. Browser data can be removed by the browser or user, so export backups. Face ID is not included in this prototype. The app does not connect to banks, and is not a security-audited product.
+For GitHub Pages use a new dedicated organization or separately-owned custom domain, publish the contents of dist/ at its root, and verify password protection and isolated storage on iPhone. Never place personal balances or passwords in source files.
